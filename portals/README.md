@@ -1,12 +1,13 @@
 # Dataset portals
 
-Publishes this dataset to **Kaggle**, **Hugging Face Datasets** and **data.world** from the files in `data/`. The listing text, row counts and dates come from this repository, so every portal matches GitHub.
+Publishes this dataset to **Kaggle**, **Hugging Face Datasets** and **data.world**, and archives it on **Zenodo** with a DOI, from the files in `data/`. The listing text, row counts and dates come from this repository, so every portal matches GitHub.
 
 | file | what it is |
 |---|---|
 | `description.md` | Hand-written intro used by all three listings. Edit this to change the copy. |
 | `build.py` | Stages `build/{kaggle,huggingface,dataworld}` from `data/`, `data/manifest.json` and `description.md` (titles, Kaggle metadata, the Hugging Face dataset card, data.world metadata). Standard library only. |
 | `sync.sh` | Runs `build.py`, then creates or updates each portal that has a token. |
+| `zenodo.py` | Creates or refreshes a **draft** Zenodo record (files + metadata) and prints its URL; `--publish` publishes it and mints the DOI. Later runs open a new version, so all versions share one concept DOI. Needs `ZENODO_TOKEN`. |
 | `make_notebook.py` | Writes `kaggle-notebook/` (the quickstart notebook and its Kaggle metadata). |
 | `kaggle-notebook/` | Kaggle usage example: combined rate for a place, nexus thresholds, SaaS taxability. |
 
