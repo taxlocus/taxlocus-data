@@ -1,0 +1,19 @@
+{
+  "id": "taxlocus/us-sales-tax-quickstart",
+  "title": "US Sales Tax Quickstart (TaxLocus data)",
+  "code_file": "quickstart.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "taxlocus/us-sales-tax-rates"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "keywords": [
+    "tax",
+    "finance"
+  ]
+}
