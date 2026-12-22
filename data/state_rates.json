@@ -2,10 +2,10 @@
   {
     "state": "AK",
     "rate": 0.0,
-    "effective_date": null,
-    "source_url": null,
-    "retrieved_at": null,
-    "note": "no statewide sales tax"
+    "effective_date": "2024-01-01",
+    "source_url": "https://arsstc.org/faqs-for-sellers/",
+    "retrieved_at": "2026-12-17",
+    "note": null
   },
   {
     "state": "AL",
@@ -211,9 +211,9 @@
     "state": "MT",
     "rate": 0.0,
     "effective_date": null,
-    "source_url": null,
-    "retrieved_at": null,
-    "note": "no statewide sales tax"
+    "source_url": "https://revenuefiles.mt.gov/taxes/general-sales-tax",
+    "retrieved_at": "2026-11-10",
+    "note": null
   },
   {
     "state": "NC",
@@ -299,9 +299,9 @@
     "state": "OR",
     "rate": 0.0,
     "effective_date": null,
-    "source_url": null,
-    "retrieved_at": null,
-    "note": "no statewide sales tax"
+    "source_url": "https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx",
+    "retrieved_at": "2026-11-10",
+    "note": null
   },
   {
     "state": "PA",

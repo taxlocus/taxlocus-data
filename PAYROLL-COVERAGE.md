@@ -5,7 +5,7 @@
 > **NOT** a set of withholding tables and **NOT** a calculation engine. Errors in
 > payroll withholding create Form 941 employer penalties.
 
-_Every count in this file is generated from the data at publish time (dataset version 5.0.0, generated 2026-12-15)._
+_Every count in this file is generated from the data at publish time (dataset version 5.0.0, generated 2026-12-22)._
 
 ## What's in
 
@@ -39,20 +39,13 @@ The SUTA tax rate itself is not published: it is experience-rated per employer a
 
 ### Local income tax: `payroll_local_income_tax`
 
-3,665 rows in 8 states, tax years 2025, 2026.
+3,757 rows in 8 states, tax years 2025, 2026, 2027.
 
-Rows for 2026 by state:
+Rows for 2027 by state:
 
 | state | rows | sources |
 |---|---:|---|
-| PA | 2,627 | PA DCED EIT register (`pa_dced_eit`) |
-| OH | 864 | CCA member list (`oh_cca`), Ohio DOR municipal rate PDF (`oh_dor`), RITA member list (`oh_rita`) |
 | IN | 92 | Indiana DOR Departmental Notice 1 (`in_dor_dn01`) |
-| MD | 24 | curated from the Comptroller of Maryland (`md_curated`) |
-| MI | 24 | curated from each city or state agency (`phase2_curated`) |
-| MO | 2 | curated from each city or state agency (`phase2_curated`) |
-| NY | 2 | curated from each city or state agency (`phase2_curated`) |
-| DE | 1 | curated from each city or state agency (`phase2_curated`) |
 
 `rate_basis` is `approximation` for: Yonkers. Their `resident_rate` approximates a tax that is not a rate on wages; read `notes`.
 
@@ -75,7 +68,7 @@ Kentucky occupational license fees (no central registry), Iowa school district s
 
 ## Refresh
 
-The scraped sources (`pa_dced_eit`, `oh_dor`, `oh_rita`, `oh_cca`, `in_dor_dn01`) are re-read on the weekly refresh. The curated tables (federal, state PIT, SUTA, reciprocity and the curated local rows) change about once a year and are re-cut by hand. `manifest.json` records each table's `last_changed`.
+The scraped sources (`pa_dced_eit`, `oh_dor`, `oh_rita`, `oh_cca`, `in_dor_dn01`) are re-read on every refresh. The curated tables (federal, state PIT, SUTA, reciprocity and the curated local rows) change about once a year and are re-cut by hand. `manifest.json` records each table's `last_changed`.
 
 ## Disclaimer
 
@@ -87,4 +80,4 @@ TaxLocus payroll-tax data is **informational rate reference only**: not tax or l
 
 The TaxLocus [Terms of Service](https://taxlocus.com/terms) apply, including the 90-day liability cap.
 
-Corrections welcome at [github.com/Ringzero787/taxlocus-data](https://github.com/Ringzero787/taxlocus-data).
+Corrections welcome at [github.com/taxlocus/taxlocus-data](https://github.com/taxlocus/taxlocus-data).

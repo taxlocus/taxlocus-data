@@ -5470,11 +5470,12 @@
     "category": "food.grocery",
     "category_description": "Unprepared groceries; staples; produce; meat; dairy.",
     "taxable": true,
-    "treatment": "taxable",
+    "treatment": "conditional",
     "conditions": {
-      "note": "Idaho taxes groceries at the full 6% rate; a grocery credit on the income-tax return offsets it for residents."
+      "note": "Idaho taxes groceries at the full 6% rate; a grocery credit on the income-tax return offsets it for residents. A resort city may exempt groceries from its own tax; where its source says so (Ketchum, Lava Hot Springs, Harrison, McCall from 2026, Cascade from 2027) that city's tax is not charged.",
+      "local_food_rate": true
     },
-    "effective_date": "2026-05-21",
+    "effective_date": "2024-01-01",
     "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3024a/",
     "retrieved_at": "2026-12-03"
   },
@@ -7579,7 +7580,7 @@
       "state_exempt": true,
       "local_taxable": true
     },
-    "effective_date": "2026-05-21",
+    "effective_date": "2024-01-01",
     "source_url": "https://www.legis.la.gov/Legis/Law.aspx?d=101873",
     "retrieved_at": "2026-12-03"
   },
@@ -9894,15 +9895,16 @@
     "state": "MN",
     "category": "medical.equipment",
     "category_description": "Wheelchairs, hearing aids, prosthetics, durable medical equipment.",
-    "taxable": true,
+    "taxable": false,
     "treatment": "conditional",
     "conditions": {
-      "note": "DME for home use exempt when prescribed.",
-      "prescription_required": true
+      "note": "Durable medical equipment for home use only, mobility enhancing equipment and prosthetic devices for human use are exempt (Minn. Stat. 297A.67, subd. 7(a)(4) to (6)). No prescription and no exemption certificate is required.",
+      "caveat": "Durable medical equipment sold for other than home use, for example to a hospital, clinic or nursing home, is taxable. A prescription does not make a taxable item exempt (Minnesota Department of Revenue Fact Sheet 117B).",
+      "exempt_if": "home_use_dme_or_mobility_equipment_or_prosthetic"
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://www.revenue.state.mn.us/drugs-and-medical-devices",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.revisor.mn.gov/statutes/cite/297A.67",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "MN",
@@ -9925,10 +9927,12 @@
     "category_description": "Prescription drugs (typically exempt nationwide).",
     "taxable": false,
     "treatment": "exempt",
-    "conditions": {},
+    "conditions": {
+      "note": "Drugs for human use are exempt, prescription and over-the-counter alike (Minn. Stat. 297A.67, subd. 7(a)(1))."
+    },
     "effective_date": "2026-05-21",
-    "source_url": "https://www.revenue.state.mn.us/drugs-and-medical-devices",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.revisor.mn.gov/statutes/cite/297A.67",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "MN",
@@ -10695,7 +10699,9 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "SNAP-eligible groceries are taxed at the 5% state rate from 2025-07-01 (7% before); local sales taxes apply in full. Canned or bottled beverages take the 5% rate.",
+      "note": "SNAP-eligible groceries are taxed at the 5% state rate from 2025-07-01 (7% before); Jackson's 1% special tax does not apply (DOR Notice 72-14-2); Tupelo's tax is charged with a warning. Canned or bottled beverages take the 5% rate.",
+      "local_rate_type": "food",
+      "local_rate_unknown": "taxed_with_warning",
       "reduced_state_rate": 0.05
     },
     "effective_date": "2025-07-01",
@@ -10734,7 +10740,9 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "SNAP-eligible groceries are taxed at the 5% state rate from 2025-07-01 (7% before); local sales taxes apply in full.",
+      "note": "SNAP-eligible groceries are taxed at the 5% state rate from 2025-07-01 (7% before); Jackson's 1% special tax does not apply (DOR Notice 72-14-2); Tupelo's tax is charged with a warning.",
+      "local_rate_type": "food",
+      "local_rate_unknown": "taxed_with_warning",
       "reduced_state_rate": 0.05
     },
     "effective_date": "2025-07-01",
@@ -17690,9 +17698,10 @@
     "category": "food.bottled_water",
     "category_description": "Plain, still, unsweetened, unflavored bottled drinking water (spring, mineral, distilled, or purified) sold in a sealed retail container. Excludes flavored, sweetened, or carbonated water, which is taxed as a soft drink under food.soft_drinks.",
     "taxable": true,
-    "treatment": "taxable",
+    "treatment": "conditional",
     "conditions": {
-      "note": "No general grocery exemption; only SNAP/WIC purchases are exempt. Voters rejected a full grocery-tax repeal (Initiated Measure 28) in Nov. 2024."
+      "note": "No general grocery exemption; only SNAP/WIC purchases are exempt. Voters rejected a full grocery-tax repeal (Initiated Measure 28) in Nov. 2024.",
+      "local_food_rate": true
     },
     "effective_date": "2026-08-05",
     "source_url": "https://sdlegislature.gov/api/Statutes/10-45-14.7.html",
@@ -17725,9 +17734,10 @@
     "category": "food.grocery",
     "category_description": "Unprepared groceries; staples; produce; meat; dairy.",
     "taxable": true,
-    "treatment": "taxable",
+    "treatment": "conditional",
     "conditions": {
-      "note": "South Dakota taxes groceries at the state rate, there is no food exemption (the IM 28 grocery exemption failed in Nov 2024)."
+      "note": "South Dakota taxes groceries at the state rate, there is no food exemption (the IM 28 grocery exemption failed in Nov 2024).",
+      "local_food_rate": true
     },
     "effective_date": "2026-05-21",
     "source_url": "https://sdlegislature.gov/api/Statutes/10-45-2.html",
@@ -20821,11 +20831,11 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "AB 177 / SB 114 pending, not enacted."
+      "note": "No Wisconsin exemption covers diapers, so they are taxed as tangible personal property at the 5% state rate plus county and local taxes (Wis. Stat. 77.52(1)). 2025 Assembly Bill 177 and Senate Bill 114, which would have exempted diapers and feminine hygiene products, failed to pass on 2026-03-23 under Senate Joint Resolution 1."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://docs.legis.wisconsin.gov/2025/proposals/ab177",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/77/iii/52",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "WI",
@@ -20834,25 +20844,26 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "2026 bill pending, not effective."
+      "note": "No Wisconsin exemption covers menstrual products, so they are taxed as tangible personal property at the 5% state rate plus county and local taxes (Wis. Stat. 77.52(1)). 2025 Assembly Bill 177 and Senate Bill 114, which would have exempted diapers and feminine hygiene products, failed to pass on 2026-03-23 under Senate Joint Resolution 1."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://docs.legis.wisconsin.gov/2025/proposals/ab177",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/77/iii/52",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "WI",
     "category": "medical.equipment",
     "category_description": "Wheelchairs, hearing aids, prosthetics, durable medical equipment.",
-    "taxable": true,
+    "taxable": false,
     "treatment": "conditional",
     "conditions": {
-      "note": "DME and prosthetics exempt when prescribed (Wis. Stat. 77.54(22m)).",
-      "prescription_required": true
+      "note": "Durable medical equipment for use in a person's home, mobility-enhancing equipment, prosthetic devices and accessories for them are exempt when used for a human being (Wis. Stat. 77.54(22b)). The statute does not require a prescription.",
+      "caveat": "Durable medical equipment that is not for use in a person's home, for example equipment sold to a hospital or clinic, is taxable.",
+      "exempt_if": "home_use_dme_or_mobility_equipment_or_prosthetic"
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/77/iii/54",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/77/iii/54/22b",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "WI",
@@ -20920,12 +20931,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "College textbooks taxable; only K-12 school-sold textbooks exempt.",
+      "note": "Textbooks are taxable tangible personal property (Wis. Stat. 77.52(1)); the exemption that reaches them is for sales by an elementary or secondary school, public or private, that is exempt from income or franchise tax (Wis. Stat. 77.54(4)). College and university textbooks are taxable.",
       "exempt_if": "sold_by_k12_school"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.revenue.wi.gov",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/77/iii/54",
+    "retrieved_at": "2026-12-09"
   },
   {
     "state": "WI",

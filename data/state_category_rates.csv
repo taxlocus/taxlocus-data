@@ -36,7 +36,7 @@ KS,food.dietary_supplements,0.0,state_portion,all,sales,state_exempt,2025-01-01,
 KS,food.grocery,0.0,state_portion,all,sales,state_exempt,2025-01-01,https://www.ksrevenue.gov/pdf/pub1223.pdf,2026-09-30
 KS,food.soft_drinks,0.0,state_portion,all,sales,state_exempt,2025-01-01,https://www.ksrevenue.gov/pdf/pub1223.pdf,2026-09-30
 LA,food.candy,0.0,state_portion,all,sales,state_exempt,2024-01-01,https://legis.la.gov/Legis/Law.aspx?d=101873,2026-09-28
-LA,food.grocery,0.0,state_portion,all,sales,state_exempt,2026-05-21,https://www.legis.la.gov/Legis/Law.aspx?d=101873,2026-12-03
+LA,food.grocery,0.0,state_portion,all,sales,state_exempt,2024-01-01,https://www.legis.la.gov/Legis/Law.aspx?d=101873,2026-12-03
 LA,food.soft_drinks,0.0,state_portion,all,sales,state_exempt,2024-01-01,https://legis.la.gov/Legis/Law.aspx?d=101873,2026-09-28
 MD,services.ai_api,0.03,total,business,none,b2b_rate,2025-07-01,https://www.marylandcomptroller.gov/legal-library/tb-30-jun-2025.html,2026-10-22
 MD,services.data_processing,0.03,total,all,none,rate_override,2025-07-01,https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/technical-bulletins/tb-56.pdf,2026-09-28
@@ -49,9 +49,9 @@ MO,food.bottled_water,0.01225,state_portion,all,food,reduced_state_rate,2024-01-
 MO,food.candy,0.01225,state_portion,all,food,reduced_state_rate,2024-01-01,https://dor.mo.gov/taxation/business/tax-types/sales-use/reduction-on-food.html,2026-09-28
 MO,food.grocery,0.01225,state_portion,all,food,reduced_state_rate,2024-01-01,https://dor.mo.gov/taxation/business/tax-types/sales-use/reduction-on-food.html,2026-10-23
 MO,food.soft_drinks,0.01225,state_portion,all,food,reduced_state_rate,2024-01-01,https://dor.mo.gov/taxation/business/tax-types/sales-use/reduction-on-food.html,2026-09-28
-MS,food.bottled_water,0.05,state_portion,all,sales,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-23
+MS,food.bottled_water,0.05,state_portion,all,food,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-23
 MS,food.candy,0.05,state_portion,all,sales,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-22
-MS,food.grocery,0.05,state_portion,all,sales,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-23
+MS,food.grocery,0.05,state_portion,all,food,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-23
 MS,food.soft_drinks,0.05,state_portion,all,sales,reduced_state_rate,2025-07-01,https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf,2026-10-22
 NC,food.bottled_water,0.02,total,all,none,rate_override,2026-08-05,https://www.ncdor.gov/documents/files/suplr-2018-0010-sales-bottled-water-dry-drink-mixes-and-related-products/open,2026-08-05
 NC,food.grocery,0.02,total,all,none,rate_override,2026-05-20,https://www.ncdor.gov/taxes-forms/sales-and-use-tax/food-non-qualifying-food-and-prepaid-meal-plans,2026-12-03

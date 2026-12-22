@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate a copy of the TaxLocus open dataset against its manifest.
 
-Published as ``scripts/validate.py`` in github.com/Ringzero787/taxlocus-data by
+Published as ``scripts/validate.py`` in github.com/taxlocus/taxlocus-data by
 db/seeds/export_open_data.py (dataset 5.0.0 on). Standard library only, Python
 3.9 or newer, so anyone can run it on a download:
 

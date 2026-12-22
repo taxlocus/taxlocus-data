@@ -1,6 +1,6 @@
 # Changelog
 
-Schema and content changes to the TaxLocus open dataset, newest first. Versions follow semver: MAJOR when a column is removed or renamed or a column's meaning changes, MINOR when columns or tables are added. Weekly data refreshes do not change the version.
+Schema and content changes to the TaxLocus open dataset, newest first. Versions follow semver: MAJOR when a column is removed or renamed or a column's meaning changes, MINOR when columns or tables are added. Data refreshes do not change the version.
 
 Older releases stay available as git tags in this repository: `v4.0.0` (`git checkout v4.0.0` gives the 4.0.0 files exactly as last published).
 

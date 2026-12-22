@@ -1,5 +1,5 @@
 state,rate,effective_date,source_url,retrieved_at,note
-AK,0.0,,,,no statewide sales tax
+AK,0.0,2024-01-01,https://arsstc.org/faqs-for-sellers/,2026-12-17,
 AL,0.04,2024-01-01,https://www.revenue.alabama.gov/sales-use/state-sales-use-tax-rates/,2026-10-22,
 AR,0.065,2024-01-01,https://www.dfa.arkansas.gov/excise-tax/sales-and-use-tax/,2026-10-22,
 AZ,0.056,2024-01-01,https://azdor.gov/individuals/income-tax-filing-assistance/understanding-use-tax,2026-10-22,
@@ -25,7 +25,7 @@ MI,0.06,2024-01-01,https://www.michigan.gov/taxes/business-taxes/sales-use-tax,2
 MN,0.06875,2024-01-01,https://www.revenue.state.mn.us/guide/taxes-and-rates,2026-10-22,
 MO,0.04225,2024-01-01,https://dor.mo.gov/taxation/business/tax-types/sales-use/,2026-10-22,
 MS,0.07,2024-01-01,https://www.dor.ms.gov/business/sales-tax-rates,2026-10-22,
-MT,0.0,,,,no statewide sales tax
+MT,0.0,,https://revenuefiles.mt.gov/taxes/general-sales-tax,2026-11-10,
 NC,0.0475,2024-01-01,https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates-other-information,2026-10-22,
 ND,0.05,2024-01-01,https://www.tax.nd.gov/sales-and-use-tax,2026-10-22,
 NE,0.055,2024-01-01,https://revenue.nebraska.gov/businesses/sales-and-use-tax,2026-10-22,
@@ -36,7 +36,7 @@ NV,0.0685,2024-01-01,https://tax.nv.gov/tax-types/sales-use-tax/,2026-10-22,
 NY,0.04,2024-01-01,https://www.tax.ny.gov/bus/st/rates.htm,2026-10-22,
 OH,0.0575,2024-01-01,https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use,2026-10-22,
 OK,0.045,2024-01-01,https://oklahoma.gov/tax/businesses/sales-use-tax.html,2026-10-22,
-OR,0.0,,,,no statewide sales tax
+OR,0.0,,https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx,2026-11-10,
 PA,0.06,2024-01-01,https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax,2026-10-22,
 RI,0.07,2024-01-01,http://webserver.rilegislature.gov/Statutes/TITLE44/44-18/44-18-18.htm,2026-10-22,
 SC,0.06,2024-01-01,https://dor.sc.gov/tax/sales,2026-10-22,

@@ -9,18 +9,18 @@ every publish, so its counts and dates always match the files.
 
 <!-- BEGIN GENERATED: data-dictionary (db/seeds/export_open_data.py) -->
 
-**Data as of 2026-12-15** (newest change in the data) · generated 2026-12-15 · dataset version 5.0.0 · refreshed weekly from the live TaxLocus corpus.
+**Data as of 2027-01-01** (newest change in the data) · generated 2026-12-22 · dataset version 5.0.0 · updated regularly from the live TaxLocus corpus.
 
 ## What this is
 
 A flat snapshot of US sales-tax rates and rules. Every count below is computed from the files at publish time.
 
-- **State base rates**: 51 rows: 48 jurisdictions with a statewide sales tax (the states that have one, plus DC) and 3 without one (AK, MT, OR), listed at 0. US territories are not covered.
-- **Local jurisdiction rates**: 18,996 rate rows for 15,078 jurisdictions in 37 states (borough, city, county, parish, special_district, transit), plus 21 retired rows kept from earlier releases.
+- **State base rates**: 51 rows: 51 jurisdictions with a statewide sales tax (the states that have one, plus DC) and 0 without one (none), listed at 0. US territories are not covered.
+- **Local jurisdiction rates**: 19,002 rate rows for 15,080 jurisdictions in 37 states (borough, city, county, parish, special_district, transit), plus 20 retired rows kept from earlier releases.
 - **Reduced and alternate state rates by category**: 80 rows.
 - **Economic-nexus thresholds**: 47 rows.
 - **Taxability matrix**: 1,703 rows, 51 states x 34 product categories.
-- **Marketplace-facilitator rules**, **filing-form line maps**, an observed **rate-change frequency** summary, and **payroll-tax** reference tables (3,665 local income tax rows; see [`PAYROLL-COVERAGE.md`](PAYROLL-COVERAGE.md)).
+- **Marketplace-facilitator rules**, **filing-form line maps**, an observed **rate-change frequency** summary, and **payroll-tax** reference tables (3,757 local income tax rows; see [`PAYROLL-COVERAGE.md`](PAYROLL-COVERAGE.md)).
 
 Both **CSV** and **JSON** are provided for every table, in [`data/`](data/).
 
@@ -54,24 +54,24 @@ Reduced state rates for some categories (groceries, drugs, digital goods) are in
 
 ## Files and schema
 
-**Dataset version 5.0.0** · generated 2026-12-15 · newest change in the data: 2026-12-15 · refreshed weekly.
+**Dataset version 5.0.0** · generated 2026-12-22 · newest change in the data: 2027-01-01 · updated regularly.
 
 Every table is published as `<table>.csv` and `<table>.json`. `manifest.json` lists each file's sha256, byte size and row count, and each table's key, columns, enum values and `last_changed`. `scripts/validate.py` checks the files against it.
 
 | table | rows | last changed | unique row key |
 |-------|-----:|--------------|----------------|
-| [`state_rates`](#state_rates) | 51 | 2026-12-14 | `state` |
-| [`jurisdiction_rates`](#jurisdiction_rates) | 19,017 | 2026-12-14 | `source_key`, `rate_type` |
+| [`state_rates`](#state_rates) | 51 | 2026-12-17 | `state` |
+| [`jurisdiction_rates`](#jurisdiction_rates) | 19,022 | 2026-12-22 | `source_key`, `rate_type` |
 | [`nexus_thresholds`](#nexus_thresholds) | 47 | 2026-11-18 | `state` |
-| [`taxability`](#taxability) | 1,703 | 2026-12-08 | `state`, `category` |
-| [`state_category_rates`](#state_category_rates) | 80 | 2026-12-08 | `state`, `category`, `buyer` |
+| [`taxability`](#taxability) | 1,703 | 2026-12-21 | `state`, `category` |
+| [`state_category_rates`](#state_category_rates) | 80 | 2026-12-21 | `state`, `category`, `buyer` |
 | [`marketplace_facilitator_rules`](#marketplace_facilitator_rules) | 47 | 2026-10-30 | `state` |
-| [`rate_change_frequency`](#rate_change_frequency) | 26 | 2026-12-14 | `state` |
+| [`rate_change_frequency`](#rate_change_frequency) | 26 | 2026-12-22 | `state` |
 | [`filing_forms`](#filing_forms) | 46 | 2026-11-09 | `state_code` |
 | [`payroll_federal_rates`](#payroll_federal_rates) | 4 | 2026-11-09 | `year` |
 | [`payroll_state_pit`](#payroll_state_pit) | 110 | 2026-11-09 | `year`, `state` |
 | [`payroll_state_suta`](#payroll_state_suta) | 121 | 2026-11-18 | `year`, `state` |
-| [`payroll_local_income_tax`](#payroll_local_income_tax) | 3,665 | 2026-12-15 | `year`, `state`, `jurisdiction_type`, `jurisdiction_name` |
+| [`payroll_local_income_tax`](#payroll_local_income_tax) | 3,757 | 2027-01-01 | `year`, `state`, `jurisdiction_type`, `jurisdiction_name` |
 | [`payroll_reciprocity`](#payroll_reciprocity) | 30 | 2026-09-28 | `state_a`, `state_b` |
 
 ### `state_rates`
@@ -91,7 +91,7 @@ Covers the 50 states and DC. US territories (Puerto Rico, Guam, the US Virgin Is
 
 ### `jurisdiction_rates`
 
-Local jurisdiction rates: 19,017 rows.
+Local jurisdiction rates: 19,022 rows.
 
 | column | description |
 |--------|-------------|
@@ -232,7 +232,7 @@ Federal FICA / FUTA: 4 rows.
 | `futa_credit_max` | maximum state credit against FUTA |
 | `futa_wage_base` | FUTA wage base |
 | `citation_url` | IRS / SSA source |
-| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the weekly run. |
+| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the export run. |
 
 ### `payroll_state_pit`
 
@@ -250,7 +250,7 @@ State personal income tax (wage withholding): 110 rows.
 | `supplemental_rate_verified` | `true` whenever `supplemental_rate` is filled (each one is quoted from `supplemental_source_url`); blank when `supplemental_rate` is blank |
 | `citation_url` | state DOR / withholding guide |
 | `notes` | per-state nuance |
-| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the weekly run. |
+| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the export run. |
 | `supplemental_source_url` | the state withholding guide `supplemental_rate` or `supplemental_note` was read from (blank where none was verified) |
 | `supplemental_note` | what the guide says about supplemental wages, quoted, or why `supplemental_rate` is blank |
 
@@ -270,11 +270,11 @@ Wage bases only. Per-employer SUTA rates are experience-rated, assigned by the s
 | `max_rate` | top of the experience-rate range; NOT YET POPULATED |
 | `citation_url` | state UI agency |
 | `notes` | per-state nuance |
-| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the weekly run. |
+| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the export run. |
 
 ### `payroll_local_income_tax`
 
-City / county / municipal income tax: 3,665 rows.
+City / county / municipal income tax: 3,757 rows.
 
 | column | description |
 |--------|-------------|
@@ -288,7 +288,7 @@ City / county / municipal income tax: 3,665 rows.
 | `courtesy_withholding` | whether the state publishes a courtesy-withholding flag |
 | `citation_url` | state DOR / local agency |
 | `notes` | source document and date, brackets, credits, administrator |
-| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the weekly run. |
+| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the export run. |
 | `source` | which source owns the row. Values in this release: `in_dor_dn01`, `md_curated`, `oh_cca`, `oh_dor`, `oh_rita`, `pa_dced_eit`, `phase2_curated` |
 | `rate_basis` | `wage_rate`, or `approximation` where `notes` say `resident_rate` only approximates a tax that is not a rate on wages (Yonkers: a surcharge on state income tax); `non_resident_rate` is a wage rate either way. Added in 5.0.0. Values in this release: `approximation`, `wage_rate` |
 
@@ -303,7 +303,7 @@ State income-tax reciprocity agreements: 30 rows.
 | `direction` | `mutual` or `a_to_b` (one-way). Values in this release: `mutual` |
 | `citation_url` | state DOR |
 | `notes` | nuance |
-| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the weekly run. |
+| `as_of` | date of the source document, or the date this value last changed or was last curated against its source. NOT the date of the export run. |
 
 ### Changelog
 
